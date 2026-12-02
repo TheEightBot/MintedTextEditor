@@ -21,8 +21,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="HarfBuzzSharp" Version="14.4.0.200" />
-    <PackageReference Include="SkiaSharp" Version="4.157.0" />
+    <PackageReference Include="HarfBuzzSharp" Version="15.0.0" />
+    <PackageReference Include="SkiaSharp" Version="4.158.0" />
   </ItemGroup>
 
 </Project>
